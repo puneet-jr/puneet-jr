@@ -5,11 +5,10 @@
 Currently pursuing **B.Tech in Computer Science and Engineering** at Vellore Institute of Technology.
 
 ### What I'm Focused On
-- Designing robust **Node.js + TypeScript** backends with clean architecture
+- Designing robust  backends with clean architecture
 - Secure **Authentication & Authorization** 
-- Implementing strict **3-tier Role-Based Access Control (RBAC)**
 - Mastering **Advanced Redis** — RediSearch, RedisJSON, Bloom Filters, Sorted Sets & smart caching strategies
-- Building reliable systems with **transactions**, **message queues (BullMQ)**, and thorough **integration testing** (Jest + Supertest)
+- Building reliable systems with **transactions**, **message queues **, and thorough **testing**
 
 ### Experience
 **Backend Development Intern**  
